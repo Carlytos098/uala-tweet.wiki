@@ -6,9 +6,9 @@ Bienvenido a la wiki de **Uala-Tweet**, una plataforma de microblogging similar 
 
 - **[Arquitectura](Arquitectura)**: Este documento proporciona una descripción de alto nivel de la arquitectura del sistema, incluyendo sus componentes principales, interacciones y tecnologías utilizadas.
 
-- **[Tipo de Datos en Endpoints](Tipos_de_Datos)**: Se proporcionará información sobre los tipos de datos que reciben y devuelven cada uno de los endpoints de la API.
+~~- **[Tipo de Datos en Endpoints](Tipos_de_Datos)**: Se proporcionará información sobre los tipos de datos que reciben y devuelven cada uno de los endpoints de la API.~~
   
-- **[RFC de Cambios](RFC)**: En esta sección, se documentarán los RFC (Request For Comments) para proponer y discutir cambios en la plataforma.
+~~- **[RFC de Cambios](RFC)**: En esta sección, se documentarán los RFC (Request For Comments) para proponer y discutir cambios en la plataforma.~~
 
 ## Cómo Contribuir
 
