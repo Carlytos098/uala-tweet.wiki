@@ -12,7 +12,7 @@ Bienvenido a la wiki de **Uala-Tweet**, una plataforma de microblogging similar 
 
 ## Cómo Contribuir
 
-Si deseas contribuir al proyecto, por favor consulta la sección de contribuciones en el archivo [README.md](README.md) para más detalles sobre las pautas y pasos para hacerlo.
+Si deseas contribuir al proyecto, por favor consulta la sección de contribuciones en el archivo [README.md](README) para más detalles sobre las pautas y pasos para hacerlo.
 
 ## Contacto
 
