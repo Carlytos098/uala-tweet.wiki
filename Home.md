@@ -4,7 +4,7 @@ Bienvenido a la wiki de **Uala-Tweet**, una plataforma de microblogging similar 
 
 ## Documentación Disponibles
 
-- **[Arquitectura](Arquitectura.md)**: Este documento proporciona una descripción de alto nivel de la arquitectura del sistema, incluyendo sus componentes principales, interacciones y tecnologías utilizadas.
+- **[Arquitectura](Arquitectura)**: Este documento proporciona una descripción de alto nivel de la arquitectura del sistema, incluyendo sus componentes principales, interacciones y tecnologías utilizadas.
 
 - **[Tipo de Datos en Endpoints](Tipos_de_Datos.md)**: Se proporcionará información sobre los tipos de datos que reciben y devuelven cada uno de los endpoints de la API.
   
