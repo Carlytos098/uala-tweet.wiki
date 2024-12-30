@@ -9,7 +9,7 @@ Esta documentación describe la arquitectura de alto nivel de **Uala-Tweet**, un
 La arquitectura se organiza en varios paquetes, que incluyen la interfaz del usuario, el API Gateway, microservicios, balanceadores de carga, y la infraestructura desplegada. Cada componente de la arquitectura se comunica eficientemente a través de interfaces bien definidas.
 
 ### 1.1. Diagrama de Arquitectura
-
+![](https://raw.githubusercontent.com/Carlytos098/uala-tweet/refs/heads/main/Diagrama%20de%20Componentes.png)
 
 
 ## 2. Componentes de la Aplicación
